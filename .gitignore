@@ -1,0 +1,18 @@
+# Flutter / build
+.dart_tool/
+build/
+.flutter-plugins*
+.packages
+# generated (CI regenerates)
+*.g.dart
+editor_src/node_modules/
+# signing — never commit
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+*.jks
+*.keystore
+# local
+.idea/
+*.iml
+local.properties

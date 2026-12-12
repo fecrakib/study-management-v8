@@ -1,0 +1,30 @@
+{
+  "name": "studypro-editor",
+  "private": true,
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --outfile=../assets/editor/editor.js"
+  },
+  "dependencies": {
+    "@tiptap/core": "^2.10.0",
+    "@tiptap/starter-kit": "^2.10.0",
+    "@tiptap/extension-table": "^2.10.0",
+    "@tiptap/extension-table-row": "^2.10.0",
+    "@tiptap/extension-table-cell": "^2.10.0",
+    "@tiptap/extension-table-header": "^2.10.0",
+    "@tiptap/extension-image": "^2.10.0",
+    "@tiptap/extension-underline": "^2.10.0",
+    "@tiptap/extension-text-style": "^2.10.0",
+    "@tiptap/extension-color": "^2.10.0",
+    "@tiptap/extension-highlight": "^2.10.0",
+    "@tiptap/extension-text-align": "^2.10.0",
+    "@tiptap/extension-link": "^2.10.0",
+    "katex": "^0.16.11",
+    "@fontsource/noto-sans-bengali": "^5.1.0",
+    "@fontsource/noto-serif-bengali": "^5.1.0",
+    "@fontsource/noto-sans": "^5.1.0",
+    "@fontsource/noto-serif": "^5.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
